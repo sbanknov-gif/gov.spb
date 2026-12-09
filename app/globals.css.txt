@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: 'Inter', system-ui, sans-serif;
+  color: #2E2E2E;
+  background: #fff;
+}
+h1, h2, h3, h4 { font-family: 'TT Firs Neue', 'Onest', system-ui, sans-serif; letter-spacing: -0.01em; }
+.container-content { max-width: 1280px; margin: 0 auto; padding: 0 24px; }
+@media (max-width: 640px) { .container-content { padding: 0 16px; } }
+.no-scrollbar::-webkit-scrollbar { display: none; }
